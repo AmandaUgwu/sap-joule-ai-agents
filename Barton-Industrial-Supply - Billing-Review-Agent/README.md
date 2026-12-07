@@ -814,14 +814,7 @@ This repository documents my development approach, initial prompt, design decisi
 
 ---
 
-## Author
 
-**Amanda Ugwuoke**
-
-SAP Certified Joule Developer | AI & Machine Learning
-
-- [GitHub](https://github.com/AmandaUgwu)
-- [LinkedIn](https://www.linkedin.com/in/amanda-ugwuoke-a21aa8296/)
 - [Substack — Pretty Pipelines](https://substack.com/@prettypipelines)
 
 ---
