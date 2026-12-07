@@ -336,7 +336,11 @@ The implementation focuses on extending enterprise AI agent capabilities through
 
 The project is documented for educational and portfolio purposes. Production deployment and measured business outcomes are outside the scope of this implementation.
 
----
+--- 
+
+<img width="1912" height="965" alt="image" src="https://github.com/user-attachments/assets/3e1f2fa2-caa9-4bcc-b7c5-d221700e97c2" />
+
+
 
 
 
